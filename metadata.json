@@ -1,0 +1,6 @@
+{
+  "name": "Vespera Objects",
+  "description": "Curated architectural lighting, sculptural seating, stoneware ceramics, and precision desk objects.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
